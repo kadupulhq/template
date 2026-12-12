@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   release:
-    uses: kadupulhq/.github/.github/workflows/release.yml@b75aa2c4533c568b24f1e062992f103d5c1b3c4e
+    uses: kadupulhq/.github/.github/workflows/release.yml@e3220a9df5321b353af3ec57584461e653e54808
     # Turning on tarball or image below also needs packages: write,
     # id-token: write and attestations: write here. A called workflow can only
     # narrow the caller's token, never widen it.
